@@ -60,7 +60,7 @@ Then somebody plays a Monsoon, everyone picks up a card, and you find out who yo
 2. **Choose "Start a new room"** and send the invite link, or read out the 4-letter code.
 3. **Choose "Start the round".** That's it.
 
-**Nobody around?** Add computer players and start a round right now.
+**Nobody around?** Join a stranger's table from the **Public rooms** list on the home screen, or add computer players and start right now.
 
 <div align="center">
 
@@ -91,9 +91,9 @@ Three screens from the **same match**: a computer in English, a phone in Bengali
 
 </div>
 
-| Gather your friends | Pick the next fruit | Settle it |
+| Find a table | Pick the next fruit | Settle it |
 |:-:|:-:|:-:|
-| <img src="docs/img/room.png" alt="The waiting room, filling up with players" width="100%"> | <img src="docs/img/fruit.png" alt="Choosing mango, lime, plum or guava" width="100%"> | <img src="docs/img/results.png" alt="The results after a round" width="100%"> |
+| <img src="docs/img/room.png" alt="The list of public rooms on the home screen, each with a Join button" width="100%"> | <img src="docs/img/fruit.png" alt="Choosing mango, lime, plum or guava" width="100%"> | <img src="docs/img/results.png" alt="The results after a round" width="100%"> |
 
 ---
 
@@ -135,6 +135,7 @@ flowchart LR
 |:-:|---|---|
 | 🌍 | **Any device, one match** | Phones, tablets and computers play together. The table fits small screens, sideways phones and big monitors |
 | 🔗 | **One link to join** | No friend lists and no sign-up. Tap the link, type a name, play |
+| 🚪 | **Public or private rooms** | Keep the table for friends, or go public and let anyone join from the home screen. The host can switch in the waiting room |
 | 🗣️ | **English and বাংলা** | Everyone picks their own language, even in the same match |
 | 🤖 | **Computer players** | Practise alone or fill the empty chairs |
 | 🔄 | **Drop out, come back** | Lost signal or refreshed by mistake? Your seat and your cards are kept while the round runs |
@@ -165,6 +166,12 @@ Yes. Open a room and add up to nine computer players.
 </details>
 
 <details>
+<summary><b>Can strangers get into my room?</b></summary>
+<br>
+Only if you choose Public. Every room starts private, so people need your link or the 4-letter code. Public rooms appear in a list on the home screen that anyone can join from.
+</details>
+
+<details>
 <summary><b>Can someone join in the middle of a round?</b></summary>
 <br>
 Yes. They take a seat and get cards when the next round starts.
@@ -182,8 +189,8 @@ Rooms live only while the game is running. An empty room closes after about ten 
 
 | Checked | Result |
 |---|---|
-| **Automatic tests** | 28 of 28 pass: rules, full ten-player rounds, rejoining, both languages and security |
-| **Live match** | Two players finished a 56-move round on the public site. A move typically reached both in about a quarter of a second, measured from Bangladesh |
+| **Automatic tests** | 33 of 33 pass: rules, full ten-player rounds, rejoining, public and private rooms, both languages and security |
+| **Live match** | Two players finished a 65-move round on the public site. A move typically reached both in about a quarter of a second, measured from Bangladesh |
 | **Screen sizes** | From 320 pixels wide up to a computer, upright and sideways, plus phone, tablet and computer together in one match |
 | **Attacks** | Nine weaknesses were found and fixed. The attacks that found them no longer work |
 
@@ -196,6 +203,7 @@ Rooms live only while the game is running. An empty room closes after about ten 
 - **Nobody can peek.** The server deals the cards, and your device only ever receives your own hand.
 - **Nobody can cheat the rules.** Every move is checked on the server.
 - **No account, no ads, no tracking.** The game asks for a name to show at the table. Any nickname works.
+- **Private unless you say so.** Private rooms never appear in the list. A public room shows the host's name to everyone on the home screen.
 - **Nothing is kept.** Names and scores disappear when the room closes.
 
 <sub>The lettering is loaded from Google Fonts, so your browser contacts Google for it.</sub>
