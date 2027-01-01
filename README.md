@@ -20,7 +20,7 @@ Send one link. Everyone joins from the phone, tablet or computer they already ha
 
 <br>
 
-<a href="https://last-mango.onrender.com"><img alt="Play Last Mango now" height="54" src="https://img.shields.io/badge/%E2%96%B6%20%20PLAY%20NOW-free%20in%20your%20browser-1B5CAB?style=for-the-badge&labelColor=FFB81C"></a>
+<a href="https://last-mango.onrender.com"><img alt="Play Last Mango now" width="460" src="https://img.shields.io/badge/%E2%96%B6%20%20PLAY%20NOW-free%20in%20your%20browser-1B5CAB?style=for-the-badge&labelColor=FFB81C"></a>
 
 <sub>The first visit after a quiet spell can take about a minute while the free server wakes up.</sub>
 
@@ -64,7 +64,7 @@ Then somebody plays a Monsoon, everyone picks up a card, and you find out who yo
 
 <div align="center">
 
-<a href="https://last-mango.onrender.com"><img alt="Start a room" height="44" src="https://img.shields.io/badge/Start%20a%20room-it's%20free-FFB81C?style=for-the-badge&labelColor=14213D"></a>
+<a href="https://last-mango.onrender.com"><img alt="Start a room" width="340" src="https://img.shields.io/badge/Start%20a%20room-it's%20free-FFB81C?style=for-the-badge&labelColor=14213D"></a>
 
 </div>
 
@@ -213,7 +213,7 @@ Rooms live only while the game is running. An empty room closes after about ten 
 
 ### Who's losing first? 🥭
 
-<a href="https://last-mango.onrender.com"><img alt="Play Last Mango now" height="54" src="https://img.shields.io/badge/%E2%96%B6%20%20PLAY%20NOW-send%20the%20link%20to%20a%20friend-1B5CAB?style=for-the-badge&labelColor=FFB81C"></a>
+<a href="https://last-mango.onrender.com"><img alt="Play Last Mango now" width="460" src="https://img.shields.io/badge/%E2%96%B6%20%20PLAY%20NOW-send%20the%20link%20to%20a%20friend-1B5CAB?style=for-the-badge&labelColor=FFB81C"></a>
 
 If Last Mango started a good argument at your table, a ⭐ on this page helps other people find it.
 
