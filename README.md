@@ -135,11 +135,11 @@ flowchart LR
 |:-:|---|---|
 | 🌍 | **Any device, one match** | Phones, tablets and computers play together. The table fits small screens, sideways phones and big monitors |
 | 🔗 | **One link to join** | No friend lists and no sign-up. Tap the link, type a name, play |
-| 🚪 | **Public or private rooms** | Keep the table for friends, or go public and let anyone join from the home screen. The host can switch in the waiting room |
+| 🚪 | **Public or private rooms** | Keep the table for friends, or go public and let anyone join from the home screen. The host can switch before the game or between rounds |
 | 🗣️ | **English and বাংলা** | Everyone picks their own language, even in the same match |
 | 🤖 | **Computer players** | Practise alone or fill the empty chairs |
 | 🔄 | **Drop out, come back** | Lost signal or refreshed by mistake? Your seat and your cards are kept while the round runs |
-| ⏱️ | **No endless waiting** | Each turn has 45 seconds, then the game plays on |
+| ⏱️ | **No endless waiting** | The host picks 30 seconds, 45 seconds or 1 minute for each turn. When time runs out, the game plays on |
 | 👑 | **A host in charge** | Whoever opens the room starts the rounds and can remove a player |
 | 🎨 | **Its own look** | Original cards and art, made for this game |
 
@@ -189,8 +189,8 @@ Rooms live only while the game is running. An empty room closes after about ten 
 
 | Checked | Result |
 |---|---|
-| **Automatic tests** | 33 of 33 pass: rules, full ten-player rounds, rejoining, public and private rooms, both languages and security |
-| **Live match** | Two players finished a 65-move round on the public site. A move typically reached both in about a quarter of a second, measured from Bangladesh |
+| **Automatic tests** | 34 of 34 pass: rules, full ten-player rounds, rejoining, public and private rooms, turn times, both languages and security |
+| **Live match** | Two players finished a 43-move round on the public site. A move typically reached both in about a quarter of a second, measured from Bangladesh |
 | **Screen sizes** | From 320 pixels wide up to a computer, upright and sideways, plus phone, tablet and computer together in one match |
 | **Attacks** | Nine weaknesses were found and fixed. The attacks that found them no longer work |
 
